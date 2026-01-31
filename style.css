@@ -1,0 +1,94 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Top Ribbon */
+.top-ribbon {
+  background: #000;
+  padding: 12px 20px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.ribbon-content {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo {
+  height: 40px;
+}
+
+.top-ribbon h1 {
+  color: #fff;
+  font-size: 22px;
+  letter-spacing: 1px;
+}
+
+/* Main Content */
+.content {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 0 20px;
+  line-height: 1.7;
+}
+
+.content h2 {
+  margin-bottom: 20px;
+}
+
+.content h3 {
+  margin-top: 30px;
+  margin-bottom: 10px;
+}
+
+.content p {
+  margin-bottom: 15px;
+  color: #333;
+}
+
+/* Image / Diagram */
+.image-box {
+  text-align: center;
+  margin: 30px 0;
+}
+
+.image-box img {
+  max-width: 100%;
+  border-radius: 8px;
+}
+
+.caption {
+  font-size: 14px;
+  color: #666;
+  margin-top: 6px;
+}
+
+/* List */
+ul {
+  margin-left: 20px;
+}
+
+ul li {
+  margin-bottom: 8px;
+}
+
+/* Reference */
+.reference {
+  font-size: 14px;
+  color: #444;
+}
+
+/* Footer */
+.footer {
+  background: #111;
+  color: #fff;
+  text-align: center;
+  padding: 12px;
+  margin-top: 50px;
+}
